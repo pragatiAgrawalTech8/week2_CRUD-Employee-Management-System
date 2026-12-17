@@ -1,8 +1,8 @@
 // Run with: npm run seed
 // Clears the collection and inserts sample employees for testing
-require('dotenv').config();
-const mongoose = require('mongoose');
-const Employee = require('./models/Employee');
+import 'dotenv/config';
+import mongoose from 'mongoose';
+import Employee from './models/Employee.js'; // .js extension zaroori hai
 
 const sampleEmployees = [
   { name: 'Aarav Sharma', department: 'Engineering', role: 'Software Engineer', salary: 75000, joinDate: '2024-01-15' },
