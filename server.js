@@ -13,7 +13,7 @@ connectDB();
 
 // ===== Middleware =====
 app.use(cors({
-  origin: 'https://employeemanagementsystem-lyart.vercel.app/'
+  origin: 'https://employeemanagementsystem-lyart.vercel.app'
 }));           // allow requests from the frontend
 app.use(express.json());   // parse JSON request bodies
 
