@@ -12,9 +12,7 @@ const PORT = process.env.PORT || 5000;
 connectDB();
 
 // ===== Middleware =====
-app.use(cors({
-  origin: 'https://employeemanagementsystem-lyart.vercel.app'
-}));           // allow requests from the frontend
+app.use(cors());           // allow requests from the frontend
 app.use(express.json());   // parse JSON request bodies
 
 // ===== Routes =====
